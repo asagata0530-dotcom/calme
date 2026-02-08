@@ -1,0 +1,159 @@
+// コンセプトトップ
+.concept-wrapper {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding-inline: 40px;
+  margin-bottom: 80px;
+}
+
+.concept-top {
+  display: block;
+  font-family: "Noto Serif JP", sans-serif;
+  position: absolute;
+  top: 70px;
+  right: 10%;
+  font-weight: 500;
+  padding-left: 10px;
+  margin-bottom: 20px;
+  z-index: 10;
+  color: #5F5C58;
+  font-size: 3rem;
+}
+
+.concept-text {
+  margin-bottom: 8rem;
+
+  p {
+    font-size: 2.125rem;
+    text-align: center;
+  }
+}
+
+@media (max-width:899px) {
+  .concept-top {
+    right: 0;
+    font-size: 2rem;
+  }
+
+  .concept-text {
+    margin-bottom: 3rem;
+
+    p {
+      font-size: 1.125rem;
+    }
+  }
+}
+
+// コンセプトの説明
+.concept-explanation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 5rem;
+
+  .text {
+    width: 45%;
+    align-items: center;
+    padding-left: 8rem;
+    margin-left: 1rem;
+
+    p {
+      line-height: 2;
+      font-size: clamp(0.9375rem, 1.25vw, 1.25rem);
+    }
+  }
+
+  .img {
+    width: 50%;
+    align-items: center;
+
+    img {
+      width: 100%;
+      object-fit: cover;
+    }
+  }
+}
+
+@media (max-width:899px) {
+  .concept-explanation {
+    flex-direction: column-reverse;
+    margin-bottom: 2rem;
+
+    .text {
+      width: 100%;
+      padding-left: 0;
+      display: flex;
+      justify-content: center;
+    }
+
+    .img {
+      width: 100%;
+      margin-bottom: 2rem;
+    }
+  }
+}
+
+// コンセプト詳細
+.detail-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 2rem;
+
+  p {
+    font-size: 1.5rem;
+  }
+
+  img {
+    width: 50%;
+    border-radius: 50%;
+  }
+}
+
+.detail-item:nth-child(1),
+.detail-item:nth-child(3) {
+  p {
+    margin-left: 6rem;
+  }
+}
+
+.detail-item:nth-child(2) {
+  flex-direction: row-reverse;
+
+  p {
+    margin-right: 6rem;
+  }
+}
+
+@media (max-width:899px) {
+  .detail-item {
+    flex-direction: column;
+
+    img {
+      width: 100%;
+      margin-bottom: 2rem;
+    }
+
+    p {
+      margin-bottom: 2rem;
+      font-size: 1.25rem;
+    }
+  }
+
+  .detail-item:nth-child(1),
+  .detail-item:nth-child(3) {
+    p {
+      margin-left: 0;
+    }
+  }
+
+  .detail-item:nth-child(2) {
+    flex-direction: column;
+    margin-right: 0;
+
+    p {
+      margin-right: 0;
+    }
+  }
+
+
+}
